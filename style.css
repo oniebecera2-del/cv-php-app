@@ -1,0 +1,154 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: #f0ece4;
+  color: #2c2c2c;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.form-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.form-wrapper h1 {
+  font-size: 2rem;
+  margin-bottom: 28px;
+  color: #1a1a1a;
+  border-bottom: 3px solid #c8a96e;
+  padding-bottom: 12px;
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #c8a96e;
+  padding: 0 6px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin: 12px 0 4px;
+  color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="file"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: #fafafa;
+  transition: border 0.2s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #c8a96e;
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button[type="submit"] {
+  margin-top: 10px;
+  width: 100%;
+  padding: 14px;
+  background: #c8a96e;
+  color: #fff;
+  font-size: 1rem;
+  font-family: inherit;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #b0903c;
+}
+
+.cv-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+}
+
+.cv-header {
+  background: #2c2c2c;
+  color: #fff;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.cv-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #c8a96e;
+  flex-shrink: 0;
+}
+
+.cv-identity h1 {
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+
+.cv-jobtitle {
+  color: #c8a96e;
+  font-size: 1rem;
+  margin-bottom: 14px;
+  letter-spacing: 0.5px;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.cv-body {
+  padding: 36px 40px;
+}
+
+.cv-section {
+  margin-bottom: 28px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 24px;
+}

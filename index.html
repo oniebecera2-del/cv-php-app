@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-wrapper">
+    <h1>CV Generator</h1>
+    <form action="cv.php" method="POST" enctype="multipart/form-data">
+
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label>Full Name</label>
+        <input type="text" name="full_name" required>
+
+        <label>Job Title</label>
+        <input type="text" name="job_title" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Phone</label>
+        <input type="text" name="phone" required>
+
+        <label>Address</label>
+        <input type="text" name="address" required>
+
+        <label>Profile Photo</label>
+        <input type="file" name="photo" accept="image/*" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>About Me</legend>
+        <textarea name="about" rows="4" placeholder="Write a short summary about yourself..." required></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Education</legend>
+        <textarea name="education" rows="4" placeholder="e.g. BS Computer Science, University of..." required></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Work Experience</legend>
+        <textarea name="experience" rows="4" placeholder="e.g. Web Developer at XYZ, 2022–2024..." required></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Skills</legend>
+        <input type="text" name="skills" placeholder="e.g. PHP, HTML, CSS, JavaScript" required>
+      </fieldset>
+
+      <button type="submit">Generate CV</button>
+
+    </form>
+  </div>
+
+</body>
+</html>
